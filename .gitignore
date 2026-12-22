@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CrediSense - Dataset files
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Keep directory structure in Git
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Trained models and preprocessing artifacts
+artifacts/models/*
+artifacts/preprocessors/*
+
+# Generated reports (optional)
+# reports/evaluation/*
