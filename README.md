@@ -1,8 +1,8 @@
  <div align="center">
 <p>
-  <strong><font size="6">CrediSense</font></strong>
+  <strong><font size="20">CrediSense</font></strong>
   <br>
-  <strong><font size="3">CrediWise Loan Approval System</font></strong>
+  <i><font size="5">CrediWise Loan Approval System</font></i>
 </p>
 <p>
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=" alt="Python"/>
@@ -53,24 +53,19 @@ Derived directly from notebook imports and the local `.venv` environment:
 
 CrediSense follows a structured machine learning workflow, from raw data inspection and preprocessing to feature analysis and model development.
 
-### System Architecture
-
 ```mermaid
-flowchart TD
-    A["Raw Loan Dataset<br/>1,000 × 20"] --> B["Data Inspection<br/>Data_analysis.ipynb"]
-    B --> C["Data Cleaning & Validation"]
-    C --> D["Exploratory Data Analysis"]
-    D --> E["Cleaned Dataset"]
-    E --> F["Feature Engineering<br/>feature.ipynb"]
-    F --> G["Categorical Encoding"]
-    G --> H["Correlation Analysis"]
-    H --> I["Train-Test Split"]
-    I --> J["Preprocessing Pipeline"]
-    J --> K["Model Training & Cross-Validation"]
-    K --> L["Model Evaluation"]
-    L --> M["Model Interpretation & Finalization"]
+flowchart LR
+    A["Raw Data"] --> B["Inspection & Cleaning"]
+    B --> C["EDA"]
+    C --> D["Feature Engineering"]
+    D --> E["Encoding"]
+    E --> F["Correlation Analysis"]
+    F --> G["Train-Test Split"]
+    G --> H["Preprocessing"]
+    H --> I["Model Training & CV"]
+    I --> J["Evaluation"]
+    J --> K["Interpretation"]
 ```
-
 ### 1. Data Collection and Inspection
 - Loaded the dataset containing **1,000 records and 20 columns**.
 - Inspected data types, missing values, duplicate records, and target distribution.
@@ -112,8 +107,6 @@ Implemented in `notebooks/feature.ipynb`.
 |---|---:|---:|---:|---:|---:|
 | Majority-class baseline (`No`) | In progress | In progress | In progress | In progress | In progress |
 | Candidate classifiers (Logistic Regression, Random Forest, Gradient Boosting) | In progress | In progress | In progress | In progress | In progress |
-
-*Reference class balance in `cleaned_df.csv`: `70.2% No` (702) / `29.8% Yes` (298).*
 
 ---
 
@@ -181,5 +174,3 @@ CrediSense/
 - **Tests and CI:** Add unit tests for preprocessing/encoding and a GitHub Actions workflow.
 
 ---
-
->>>>>>> Stashed changes
