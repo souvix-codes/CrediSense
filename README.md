@@ -1,6 +1,5 @@
  <div align="center">
-<h1 align="center">CrediSense</h1>
-<h2 align="center"><em>CrediWise Loan Approval System</em></h2>
+<img src="assets/credisense-header.svg" width="100%" alt="CrediSense - CrediWise Loan Approval System"/>
 <p>
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=" alt="Python"/>
   <img src="https://img.shields.io/badge/scikit--learn-1.9.1-F7931E?logo=scikitlearn&logoColor" alt="Scikit-learn"/>
